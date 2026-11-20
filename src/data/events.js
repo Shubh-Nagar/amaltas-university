@@ -8,11 +8,74 @@ const gal = (folder, files) => files.map((f) => `${EV_BASE}/${encodeURIComponent
 
 export const ALL_EVENTS = [
   {
+    img: "/assets/images%20of%20university/events/Glove%20Selection%20and%20Technology%202026/2.webp",
+    date: "19 November 2026",
+    title: "अमलतास मेडिकल कॉलेज में ‘ग्लव सिलेक्शन और टेक्नोलॉजी’ पर सूचना साझाकरण कार्यक्रम आयोजित, मरीजों एवं स्वास्थ्यकर्मियों की सुरक्षा पर दिया विशेष जोर",
+    desc: "देवास। अमलतास मेडिकल कॉलेज एवं अस्पताल में स्वास्थ्य सेवाओं की गुणवत्ता को बेहतर बनाने तथा स्वास्थ्यकर्मियों (HCPs) एवं मरीजों की सुरक्षा सुनिश्चित करने के उद्देश्य से ‘ग्लव सिलेक्शन और टेक्नोलॉजी’ विषय पर एक महत्वपूर्ण सूचना साझाकरण एवं शैक्षणिक कार्यक्रम का सफलतापूर्वक आयोजन किया गया। कार्यक्रम के मुख्य अतिथि अमलतास मेडिकल कॉलेज एवं अस्पताल के निदेशक (प्रशासन) डॉ. प्रशांत रहे। उन्होंने अपने संबोधन में चिकित्सा क्षेत्र में संक्रमण नियंत्रण, मरीजों की सुरक्षा तथा आधुनिक चिकित्सा पद्धतियों के अनुरूप सुरक्षित कार्यप्रणाली अपनाने के महत्व पर प्रकाश डाला। इस शैक्षणिक कार्यक्रम की संपूर्ण रूपरेखा तैयार करने एवं इसे सफलतापूर्वक संपन्न कराने में ऑर्थोपेडिक्स विभाग के विभागाध्यक्ष (HOD) डॉ. पुनीत माहेश्वरी की मुख्य आयोजक के रूप में महत्वपूर्ण भूमिका रही। उनके कुशल नेतृत्व, मार्गदर्शन एवं विशेष सहयोग से कार्यक्रम को प्रभावी और ज्ञानवर्धक स्वरूप प्रदान किया गया। कार्यक्रम में डॉक्टरों, नर्सिंग स्टाफ, ओटी (ऑपरेशन थिएटर) स्टाफ एवं पैरामेडिकल कर्मियों को दस्तानों के सही चयन, उनकी गुणवत्ता, तकनीकी विशेषताओं तथा सुरक्षित उपयोग के विभिन्न पहलुओं की विस्तृत जानकारी दी गई। इस दौरान प्रमुख रूप से निम्नलिखित विषयों पर चर्चा की गई: (1) पाउडर-फ्री ग्लव्स का महत्व: पाउडर वाले दस्तानों के उपयोग से होने वाले संभावित दुष्प्रभावों, जैसे सर्जिकल संक्रमण, एडहेसन एवं ग्रैनुलोमा के जोखिमों के बारे में जानकारी दी गई। अमेरिका की US FDA सहित विभिन्न देशों में पाउडर वाले मेडिकल ग्लव्स पर लगाए गए प्रतिबंधों के संदर्भ में पाउडर-फ्री दस्तानों को अपनाने की आवश्यकता पर विशेष जोर दिया गया। (2) सही ग्लव्स का चयन एवं एलर्जी से बचाव: विभिन्न चिकित्सकीय परिस्थितियों में उपयुक्त दस्तानों के चयन, गुणवत्ता मानकों, प्रमाणन तथा दस्तानों से होने वाली एलर्जी के विषय में जानकारी साझा की गई। साथ ही, एलर्जी की समस्या से बचाव के लिए सिंथेटिक एवं अन्य उपयुक्त विकल्पों के उपयोग पर भी चर्चा की गई। (3) ग्लव्स पहनने एवं उतारने की सही तकनीक: कार्यक्रम में डॉनिंग (Donning) एवं डॉफिंग (Doffing) की वैज्ञानिक एवं सुरक्षित प्रक्रियाओं का व्यावहारिक प्रशिक्षण दिया गया। इसका उद्देश्य क्रॉस-कंटामिनेशन के खतरे को कम करना तथा अस्पताल में संक्रमण नियंत्रण की बेहतर व्यवस्था सुनिश्चित करना था। यह कार्यक्रम विशेष रूप से युवा चिकित्सकों, नर्सिंग एवं पैरामेडिकल स्टाफ के लिए अत्यंत उपयोगी साबित हुआ। इससे प्रतिभागियों के तकनीकी एवं व्यावहारिक ज्ञान में वृद्धि के साथ-साथ सुरक्षित सर्जिकल प्रक्रियाओं और संक्रमण नियंत्रण के प्रति जागरूकता को भी बढ़ावा मिला। कार्यक्रम के समापन पर मुख्य अतिथि डॉ. प्रशांत, मुख्य आयोजक डॉ. पुनीत माहेश्वरी एवं अमलतास मेडिकल कॉलेज प्रशासन के प्रति आभार व्यक्त किया गया। उनके सहयोग, मार्गदर्शन एवं सकारात्मक पहल से चिकित्सा संस्थान में मरीजों एवं स्वास्थ्यकर्मियों की सुरक्षा को और अधिक सुदृढ़ करने की दिशा में एक महत्वपूर्ण कदम उठाया गया। अमलतास मेडिकल कॉलेज एवं अस्पताल भविष्य में भी चिकित्सा शिक्षा, प्रशिक्षण, आधुनिक तकनीक एवं सुरक्षित स्वास्थ्य सेवाओं को प्रोत्साहित करने के लिए इस प्रकार के शैक्षणिक कार्यक्रम आयोजित करने के लिए प्रतिबद्ध है।",
+    gallery: gal("Glove Selection and Technology 2026", ["1.jpeg", "2.jpeg"]),
+  },
+  {
+    img: "/assets/images%20of%20university/events/World%20Keratoconus%20Day%202026/1.webp",
+    date: "17 November 2026",
+    title: "अमलतास मेडिकल कॉलेज एवं हॉस्पिटल में विश्व केराटोकोनस दिवस पर जागरूकता कार्यक्रम आयोजित",
+    desc: "देवास। अमलतास मेडिकल कॉलेज एवं हॉस्पिटल में विश्व केराटोकोनस दिवस के अवसर पर नेत्र रोग विभाग द्वारा जागरूकता कार्यक्रम आयोजित किया गया। कार्यक्रम के मुख्य अतिथि नेत्र रोग विभाग के विभागाध्यक्ष एवं नेत्र रोग विशेषज्ञ डॉ. शिशिर ऊर्ध्वरेशे थे। इस अवसर पर डॉ. शिशिर ऊर्ध्वरेशे ने केराटोकोनस (Keratoconus) बीमारी के बारे में विस्तार से जानकारी देते हुए बताया कि यह आंखों की कॉर्निया से संबंधित बीमारी है। कॉर्निया आंख के सामने स्थित पारदर्शी परत होती है, जो सामान्य रूप से गोलाकार होती है। केराटोकोनस में यह परत धीरे-धीरे पतली होने लगती है और आगे की ओर शंकु के आकार में उभरने लगती है। इसके कारण आंखों में प्रवेश करने वाली रोशनी का फोकस प्रभावित होता है और व्यक्ति को धुंधला दिखाई देने लगता है। यह बीमारी सामान्यतः किशोरावस्था एवं युवावस्था में शुरू होती है तथा दोनों आंखों को प्रभावित कर सकती है, हालांकि दोनों आंखों में इसका प्रभाव अलग-अलग हो सकता है। डॉ. शिशिर उर्ध्वरेशे ने बताया कि केराटोकोनस के प्रमुख लक्षणों में दृष्टि का धुंधला होना, चश्मे का नंबर बार-बार बदलना, एक ही वस्तु का दोहरा दिखाई देना, रात में वाहन चलाने में परेशानी तथा रोशनी के चारों ओर चमक दिखाई देना शामिल हैं। यदि किसी बच्चे या युवा का चश्मे का नंबर बार-बार बदल रहा है अथवा चश्मा लगाने के बावजूद स्पष्ट दिखाई नहीं दे रहा है, तो इसे सामान्य समस्या समझकर नजरअंदाज नहीं करना चाहिए। उन्होंने बताया कि बार-बार और जोर से आंखें रगड़ना केराटोकोनस के बढ़ने का एक महत्वपूर्ण जोखिम कारक है। आंखों में एलर्जी, खुजली और जलन होने पर आंखों को मसलने से बचना चाहिए। धूल-मिट्टी से आंखों की सुरक्षा करनी चाहिए तथा एलर्जी होने पर विशेषज्ञ चिकित्सक से परामर्श लेना चाहिए। उन्होंने यह भी बताया कि इस बीमारी में आनुवंशिक कारणों की भूमिका हो सकती है और परिवार में किसी सदस्य को केराटोकोनस होने पर अन्य सदस्यों को भी आंखों की जांच करवानी चाहिए। बीमारी की पहचान के लिए सामान्य नेत्र परीक्षण के साथ कॉर्नियल टोपोग्राफी एवं कॉर्नियल टोमोग्राफी जैसी विशेष जांचें की जाती हैं, जिनसे कॉर्निया की मोटाई और उसकी बनावट का पता चलता है। उपचार के संबंध में उन्होंने बताया कि शुरुआती अवस्था में चश्मे या विशेष कॉन्टैक्ट लेंस से दृष्टि में सुधार किया जा सकता है। बीमारी की प्रगति को रोकने के लिए कॉर्नियल कोलेजन क्रॉस लिंकिंग (CXL) एक महत्वपूर्ण आधुनिक उपचार पद्धति है, जिसमें कॉर्निया को मजबूत किया जाता है। कुछ मरीजों में कॉर्नियल रिंग तथा अत्यधिक गंभीर अवस्था में कॉर्निया प्रत्यारोपण की आवश्यकता भी हो सकती है। उन्होंने विशेष रूप से स्कूल एवं कॉलेज के विद्यार्थियों, अभिभावकों तथा आम नागरिकों से अपील की कि आंखों को बार-बार रगड़ने की आदत से बचें, आंखों में एलर्जी एवं खुजली का समय पर उपचार करवाएं तथा दृष्टि में किसी भी प्रकार का बदलाव होने पर नेत्र रोग विशेषज्ञ से परामर्श अवश्य लें। समय पर बीमारी की पहचान और उचित उपचार से इसकी प्रगति को नियंत्रित कर दृष्टि को सुरक्षित रखने में महत्वपूर्ण सहायता मिलती है। कार्यक्रम में मुख्य अतिथि डॉ. शिशिर ऊर्ध्वरेशे का स्वागत अस्पताल के निदेशक प्रशासन डॉ. प्रशांत ने किया। डॉ. उन्नति खंडेलवाल ने अतिथियों का स्वागत किया। कार्यक्रम का संचालन डॉ. दिव्यांशी जिंदल ने किया तथा आभार प्रदर्शन नेत्र रोग विभाग की डॉ. ममलेश्वरी पाटिल ने किया।",
+    gallery: gal("World Keratoconus Day 2026", ["1.jpeg", "2.jpeg"]),
+  },
+  {
+    img: "/assets/images%20of%20university/events/World%20Diabetes%20Day%202026/1.webp",
+    date: "14 November 2026",
+    title: "अमलतास मेडिकल कॉलेज एवं हॉस्पिटल, देवास में विश्व मधुमेह दिवस मनाया गया",
+    desc: "अमलतास मेडिकल कॉलेज एवं हॉस्पिटल, देवास में विश्व मधुमेह दिवस (World Diabetes Day) के अवसर पर जागरूकता कार्यक्रम आयोजित किया गया। कार्यक्रम के मुख्य वक्ता प्रसिद्ध नेफ्रोलॉजिस्ट डॉ. अजय (डी.एम.) थे। अपने संबोधन में डॉ. अजय ने बताया कि भारत में मधुमेह (डायबिटीज) के मरीजों की संख्या लगातार बढ़ रही है। मधुमेह एक ऐसी बीमारी है, जो शरीर के लगभग सभी प्रमुख अंगों को प्रभावित कर सकती है। समय रहते इस पर नियंत्रण नहीं किया जाए तो किडनी, हृदय, आंखों एवं अन्य अंगों से संबंधित गंभीर दीर्घकालिक जटिलताएं उत्पन्न हो सकती हैं। उन्होंने मधुमेह से बचाव एवं नियंत्रण के लिए संतुलित एवं नियमित दिनचर्या अपनाने, हरी सब्जियां, सलाद एवं पर्याप्त प्रोटीन युक्त आहार लेने, नियमित व्यायाम करने तथा तैलीय एवं मीठे खाद्य पदार्थों का सेवन कम करने की सलाह दी। साथ ही तनाव कम करने के लिए ध्यान एवं योग को दिनचर्या में शामिल करने पर जोर दिया। उन्होंने बताया कि मधुमेह केवल बुजुर्गों की बीमारी नहीं है, बल्कि बच्चों एवं युवाओं को भी प्रभावित कर सकती है। इसलिए प्रत्येक व्यक्ति को समय-समय पर अपना ब्लड शुगर परीक्षण करवाना चाहिए, ताकि बीमारी का समय रहते पता लगाकर उपचार शुरू किया जा सके और भविष्य की जटिलताओं से बचा जा सके। कार्यक्रम में मुख्य वक्ता का स्वागत अमलतास के निदेशक प्रशासन डॉ. प्रशांत द्वारा किया गया। कार्यक्रम का संचालन डॉ. शफक एवं डॉ हर्षा ने किया तथा अंत में सुपर स्पेशलिटी सेवाओं की प्रबंधक सुश्री मेघा सोनी ने सभी अतिथियों एवं उपस्थितजनों के प्रति आभार व्यक्त किया। अमलतास मेडिकल कॉलेज एवं हॉस्पिटल का उद्देश्य बेहतर चिकित्सा सेवाओं के साथ-साथ समाज में स्वास्थ्य के प्रति जागरूकता बढ़ाना भी है।",
+    gallery: gal("World Diabetes Day 2026", ["1.jpeg", "2.jpeg"]),
+  },
+  {
+    img: "/assets/images%20of%20university/events/NMC%20President%20Visit%20Cancer%20Research%202026/5.webp",
+    date: "6 November 2026",
+    title: "अमलतास मेडिकल कॉलेज को विश्वस्तरीय कैंसर उपचार एवं अनुसंधान केंद्र बनाने की दिशा में एक नई पहल!",
+    desc: "NMC अध्यक्ष डॉ. अभिजात चंद्रकांत सेठ एवं लंदन के प्रख्यात कैंसर विशेषज्ञ प्रो. डॉ. दविंदर कुमार के मार्गदर्शन से चिकित्सा एवं कैंसर अनुसंधान के क्षेत्र में अमलतास को नई दिशा और नई संभावनाएं मिलेंगी।",
+    gallery: gal("NMC President Visit Cancer Research 2026", Array.from({ length: 6 }, (_, i) => `${i + 1}.jpeg`)),
+  },
+  {
+    img: "/assets/images%20of%20university/events/Diwali%20Celebration%20Pharmacy%202026/2.webp",
+    date: "4 November 2026",
+    title: "Diwali Celebration at Amaltas Institute of Pharmacy",
+    desc: "The spirit of Diwali was celebrated with great enthusiasm and joy at Amaltas Institute of Pharmacy. The celebration was filled with festive vibes, traditional attire, beautiful decorations, and cheerful moments. The event brought students and faculty members together, spreading the message of happiness, positivity, prosperity, and togetherness.",
+    gallery: gal("Diwali Celebration Pharmacy 2026", Array.from({ length: 17 }, (_, i) => `${i + 1}.jpeg`)),
+  },
+  {
+    img: "/assets/images%20of%20university/events/White%20Coat%20Ceremony%20MBBS%202026/6.webp",
+    date: "3 November 2026",
+    title: "अमलतास मेडिकल कॉलेज में नए सफर की शुरुआत! — व्हाइट कोट सेरेमनी",
+    desc: "अमलतास इंस्टीट्यूट ऑफ मेडिकल साइंसेज, देवास में नवप्रवेशित MBBS विद्यार्थियों के स्वागत हेतु भव्य ‘व्हाइट कोट सेरेमनी’ का आयोजन किया गया। इस गरिमामय समारोह में विद्यार्थियों ने व्हाइट कोट धारण कर मानव सेवा, समर्पण, नैतिकता और चिकित्सा पेशे की गरिमा बनाए रखने की शपथ ली। यह पल उनके जीवन में डॉक्टर बनने की दिशा में एक नई जिम्मेदारी और नए संकल्प का प्रतीक बना। मुख्य अतिथि डॉ. राजेश व्यास एवं चेयरमैन श्री मयंकराज सिंह भदौरिया सहित सभी गणमान्य अतिथियों, प्राध्यापकों एवं अभिभावकों की गरिमामयी उपस्थिति ने समारोह को विशेष बनाया। व्हाइट कोट सिर्फ पहचान नहीं, बल्कि मानवता की सेवा का संकल्प है। सभी नवप्रवेशित विद्यार्थियों को उज्ज्वल भविष्य की हार्दिक शुभकामनाएं!",
+    gallery: gal("White Coat Ceremony MBBS 2026", Array.from({ length: 12 }, (_, i) => `${i + 1}.jpeg`)),
+  },
+  {
+    img: "/assets/images%20of%20university/events/Diwali%20Celebration%20Nursing%202026/5.webp",
+    date: "2 November 2026",
+    title: "A Celebration of Lights, Love & Togetherness — Diwali at Amaltas Institute of Nursing Sciences",
+    desc: "Diwali was celebrated with great joy and enthusiasm at Amaltas Institute of Nursing Sciences. The campus was filled with festive decorations, sparkling lights, cheerful smiles, and a spirit of togetherness. Students, faculty members, and staff came together to celebrate the festival, spreading happiness, positivity, and the message of love and unity. The celebration created beautiful memories and strengthened the bond of togetherness among everyone.",
+    gallery: gal("Diwali Celebration Nursing 2026", Array.from({ length: 8 }, (_, i) => `${i + 1}.jpeg`)),
+  },
+  {
+    img: "/assets/images%20of%20university/events/Sun%20Pharma%20Industrial%20Visit%202026/1.webp",
+    date: "26 October 2026",
+    title: "Industrial Visit to Sun Pharmaceutical Industries Ltd.",
+    desc: "Students of Amaltas Institute of Pharmacy visited Sun Pharmaceutical Industries Ltd. as part of an industrial visit to gain practical knowledge of pharmaceutical manufacturing, quality control, quality assurance, and various industrial processes. The visit provided students with valuable industry exposure and an opportunity to understand how theoretical knowledge is applied in the pharmaceutical industry.",
+    gallery: gal("Sun Pharma Industrial Visit 2026", ["1.jpeg", "2.jpeg", "3.jpeg"]),
+  },
+  {
     img: "/assets/images%20of%20university/events/Garba%20Celebration%20Paramedical%202026/1.webp",
     date: "17 October 2026",
     title: "A Glimpse of Garba Celebration at Amaltas Institute of Medical Sciences (Paramedical Sciences)",
     desc: "Amaltas Institute of Medical Sciences (Paramedical Sciences) celebrated the vibrant festival of Garba with great enthusiasm, joy, and cultural spirit. The event was filled with energetic performances, colorful traditional attire, and moments of togetherness, creating beautiful memories for students and faculty members. Tradition, Culture & Celebration – Bringing Hearts Together!",
     gallery: gal("Garba Celebration Paramedical 2026", ["1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg", "5.jpeg"]),
+  },
+  {
+    img: "/assets/images%20of%20university/events/Anatomy%20Day%20Medical%20Sciences%202026/3.webp",
+    date: "15 October 2026",
+    title: "Anatomy Day Celebration at Amaltas Institute of Medical Sciences!",
+    desc: "Anatomy Day was celebrated with great enthusiasm at Amaltas Institute of Medical Sciences, Dewas. The event highlighted the importance of human anatomy in medical science and provided students with an opportunity to deepen their knowledge through learning and academic activities.",
+    gallery: gal("Anatomy Day Medical Sciences 2026", Array.from({ length: 8 }, (_, i) => `${i + 1}.jpeg`)),
   },
   {
     img: "/assets/images%20of%20university/events/World%20Anatomy%20Day%202026/1.webp",
@@ -48,6 +111,13 @@ export const ALL_EVENTS = [
     title: "चार दिवसीय राष्ट्रीय सम्मेलन ‘ICAAICON 2026’ का भव्य शुभारम्भ",
     desc: "इंदौर/देवास। इंडियन कॉलेज ऑफ एलर्जी, एस्थमा एंड एप्लाइड इम्यूनोलॉजी (ICAAI) एवं अमलतास यूनिवर्सिटी के संयुक्त तत्वावधान में 24 से 27 सितंबर तक आयोजित चार दिवसीय राष्ट्रीय सम्मेलन ‘ICAAICON 2026’ का भव्य शुभारम्भ हुआ। समारोह में अमलतास ग्रुप के संस्थापक श्री सुरेश सिंह भदौरिया ने विशेष अतिथियों एवं देशभर से आए वरिष्ठ चिकित्सा विशेषज्ञों—पद्मश्री डॉ. दिगंबर बेहरा, पद्मश्री डॉ. राजेंद्र प्रसाद, ICAAI अध्यक्ष डॉ. सुरेश कूलवाल एवं सचिव डॉ. राज कुमार—का स्मृति चिह्न भेंट कर सम्मान किया। इसके बाद ICAAICON 2026 की स्मारिका का अनावरण किया गया। सम्मेलन में जयपुर के प्रसिद्ध विशेषज्ञ डॉ. सुरेश कूलवाल को एलर्जी एवं श्वसन चिकित्सा के क्षेत्र में उत्कृष्ट योगदान के लिए ‘ICAAI Life Time Achievement Award 2026’ से सम्मानित किया गया। वहीं डॉ. शुभ्रा जैन, डॉ. शेतांशु श्रीवास्तव, डॉ. बाबू लाल जैन, डॉ. सारिका गुप्ता, डॉ. मनीष राय एवं डॉ. भरत अनिल तोषनीवाल को ‘Life Fellow’ सम्मान प्रदान किया गया। होटल मैरियट, इंदौर में आयोजित विशेष जन-जागरूकता सत्र में विशेषज्ञों ने आमजन को एलर्जी, अस्थमा, त्वचा, फूड, ड्रग एवं मौसमी एलर्जी के कारणों, लक्षणों, आधुनिक जांच और बचाव के उपायों की जानकारी दी। निःशुल्क सत्र में नागरिकों ने विशेषज्ञों से सीधे सवाल भी पूछे। ऑर्गनाइजेशन चेयरमैन डॉ. सलिल भार्गव एवं सेक्रेटरी डॉ. अभय गुप्ता ने सम्मेलन को चिकित्सा विशेषज्ञों, वैज्ञानिकों एवं युवा शोधकर्ताओं के लिए नवीनतम अनुसंधान और उपचार तकनीकों के आदान-प्रदान का महत्वपूर्ण मंच बताया। कार्यक्रम में 500 से अधिक विशेषज्ञ चिकित्सक एवं शोधार्थी शामिल हुए। समारोह में अमलतास यूनिवर्सिटी के कुलपति डॉ. आर.के. सिंह एवं कॉलेज डीन डॉ. ए.के. पीठवा भी उपस्थित रहे।",
     gallery: gal("ICAAICON 2026 Inauguration", Array.from({ length: 10 }, (_, i) => `${i + 1}.jpg`)),
+  },
+  {
+    img: "/assets/images%20of%20university/events/Pharmacy%20Week%202026/6.webp",
+    date: "24 September 2026",
+    title: "Celebrating Pharmacy Week at Amaltas Institute of Pharmacy!",
+    desc: "Pharmacy Week was celebrated with great enthusiasm at Amaltas Institute of Pharmacy, highlighting the vital role of pharmacists in healthcare and patient well-being. The celebration aimed to create awareness about the importance of pharmacy, promote professional excellence, and inspire future pharmacists to contribute towards a healthier society. Pharmacists: Caring for You, Every Step of the Way!",
+    gallery: gal("Pharmacy Week 2026", Array.from({ length: 9 }, (_, i) => `${i + 1}.jpeg`)),
   },
   {
     img: "/assets/images%20of%20university/events/Clinical%20Teaching%20Session%20Media%20Preparation/1.webp",
@@ -206,6 +276,13 @@ export const ALL_EVENTS = [
     gallery: gal("Guest Lecture on Agadtantra", ["1.jpeg"]),
   },
   {
+    img: "/assets/images%20of%20university/events/Anti-Ragging%20Day%20Paramedical%202026/3.webp",
+    date: "18 August 2026",
+    title: "Anti-Ragging Day at Amaltas Institute of Medical Sciences (Paramedical Sciences)",
+    desc: "Amaltas Institute of Medical Sciences (Paramedical Sciences) celebrated Anti-Ragging Day with great enthusiasm, spreading awareness about the importance of a safe, friendly, and respectful campus environment. Through this initiative, students were encouraged to stand against ragging and promote unity, equality, mutual respect, and a positive learning atmosphere. Together, let's make our campus ragging-free!",
+    gallery: gal("Anti-Ragging Day Paramedical 2026", Array.from({ length: 8 }, (_, i) => `${i + 1}.jpeg`)),
+  },
+  {
     img: "/assets/images%20of%20university/events/Independence%20Day%20Celebration/1.webp",
     date: "15 August 2026",
     title: "Independence Day Celebration 2026",
@@ -218,6 +295,13 @@ export const ALL_EVENTS = [
     title: "Clinical Teaching Session on Culturing and Staining Process",
     desc: "Amaltas Institute of Medical Sciences (Paramedical Sciences) conducted a clinical teaching session for pathology students in the Department of Microbiology on 13 August 2026, led by Mr. Suraj Sharma on \"Culturing and Staining Process.\" Students learned the basic principles of microbial culture, culture media, aseptic techniques, and staining methods, with special emphasis on Gram staining and its clinical importance. The interactive session strengthened students' practical understanding of microbiological laboratory procedures, concluding successfully with active participation and valuable learning outcomes.",
     gallery: gal("Clinical Teaching Session Conducted", ["1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg", "5.jpeg"]),
+  },
+  {
+    img: "/assets/images%20of%20university/events/Pharmacy%20Library%20Day%202026/3.webp",
+    date: "12 August 2026",
+    title: "Celebrating Pharmacy Library Day at Amaltas Institute of Pharmacy!",
+    desc: "A day dedicated to the importance of knowledge, learning, and research in the field of pharmacy. The celebration highlighted the vital role of library resources in shaping future pharmacists and enhancing their academic excellence. Together, let's promote the habit of reading, learning, and lifelong knowledge!",
+    gallery: gal("Pharmacy Library Day 2026", ["1.jpeg", "2.jpeg", "3.jpeg", "4.jpeg"]),
   },
   {
     img: "/assets/images%20of%20university/events/antiragging%20campaign/1.webp",

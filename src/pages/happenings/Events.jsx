@@ -181,7 +181,7 @@ export default function Events() {
         eyebrow="Happenings"
         title="Events."
         sub="A look at the conferences, ceremonies, workshops, and celebrations that fill the Amaltas campus calendar."
-        bgImg="/assets/images%20of%20university/events/P1_yoga.webp"
+        bgImg="/assets/images%20of%20university/events/events-banner-collage.webp"
         aside={<UpcomingEvents />}
       />
 
