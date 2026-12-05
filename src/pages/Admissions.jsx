@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import {
   ArrowRight, ArrowUpRight, Phone, Check, Mail, Globe,
-  Stethoscope, HeartPulse, Activity, GraduationCap, FlaskConical, Microscope, BookOpen,
+  Stethoscope, HeartPulse, Activity, GraduationCap, FlaskConical, Microscope, BookOpen, Briefcase, Award,
 } from "lucide-react";
 import { PageHero } from "../components/Layout.jsx";
 import { Reveal } from "../components/Primitives.jsx";
@@ -18,7 +18,9 @@ const CAT_META = {
   Nursing:     { icon: GraduationCap, pc: "#872822", pc2: "#B24A3E", soft: "rgba(135,40,34,.09)" },
   Pharmacy:    { icon: FlaskConical,  pc: "#9A6B04", pc2: "#C79215", soft: "rgba(154,107,4,.12)" },
   Paramedical: { icon: Microscope,    pc: "#0B2C18", pc2: "#1C5E35", soft: "rgba(11,44,24,.08)" },
-  "Ph.D.":       { icon: BookOpen,       pc: "#5A3E85", pc2: "#7A5AB0", soft: "rgba(90,62,133,.10)" },
+  "Management & Sciences": { icon: Briefcase, pc: "#1A5F8A", pc2: "#2F82B5", soft: "rgba(26,95,138,.10)" },
+  "Certificate Courses": { icon: Award, pc: "#8A5A1A", pc2: "#B07A2E", soft: "rgba(138,90,26,.10)" },
+  "Ph.D.":       { icon: BookOpen,      pc: "#5A3E85", pc2: "#7A5AB0", soft: "rgba(90,62,133,.10)" },
   // Hidden — Allied & Rehabilitation programmes temporarily unlisted.
   // Allied:      { icon: Brain,         pc: "#A8392E", pc2: "#C85A4C", soft: "rgba(168,57,46,.10)" },
 };

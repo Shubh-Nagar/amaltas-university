@@ -107,6 +107,23 @@ export const PROGRAMS = [
   // { n: "Certificate in OT Technician", d: "Paramedical Sciences", t: "Paramedical" },
   // { n: "Certificate in X-Ray Technician", d: "Paramedical Sciences", t: "Paramedical" },
   // { n: "Certificate in USG Technician", d: "Ultrasound Technician", t: "Paramedical" },
+  // Amaltas Institute of Management, Commerce & Sciences
+  { n: "B.B.A.", d: "Bachelor of Business Administration", t: "Management & Sciences" },
+  { n: "M.B.A.", d: "Master of Business Administration", t: "Management & Sciences" },
+  { n: "B.Com.", d: "Bachelor of Commerce", t: "Management & Sciences" },
+  { n: "M.Com.", d: "Master of Commerce", t: "Management & Sciences" },
+  { n: "B.Lib.", d: "Bachelor of Library Science", t: "Management & Sciences" },
+  { n: "M.Lib.", d: "Master of Library Science", t: "Management & Sciences" },
+  { n: "B.Design", d: "Bachelor of Design", t: "Management & Sciences" },
+  { n: "Hotel Management", d: "Hospitality & Hotel Administration", t: "Management & Sciences" },
+  { n: "B.S.W.", d: "Bachelor of Social Work", t: "Management & Sciences" },
+  { n: "M.S.W.", d: "Master of Social Work", t: "Management & Sciences" },
+  { n: "B.Sc. Agriculture", d: "Undergraduate Agriculture", t: "Management & Sciences" },
+  { n: "M.Sc. Agriculture", d: "Postgraduate Agriculture", t: "Management & Sciences" },
+  { n: "B.Sc.", d: "Chemistry · Botany · Zoology · Physics · Maths · Biotechnology · Computer Science", t: "Management & Sciences" },
+  { n: "M.Sc.", d: "Chemistry · Botany · Zoology · Physics · Maths · Computer Science", t: "Management & Sciences" },
+  { n: "Certificate Course in AI in Healthcare", d: "Certificate Programme · All streams", t: "Certificate Courses" },
+  { n: "Certificate Course in Hospital Information System", d: "Certificate Programme · All streams", t: "Certificate Courses" },
   { n: "Doctor of Philosophy (Ph.D.)", d: "Doctoral Research Programme", t: "Ph.D." },
   // Hidden — Allied & Rehabilitation Sciences programmes temporarily unlisted.
   // { n: "B.Sc. Clinical Psychology (Hons)", d: "Rehabilitation Sciences", t: "Allied" },
@@ -114,7 +131,7 @@ export const PROGRAMS = [
   // { n: "ISITEP (HI/ID)", d: "Hearing / Intellectual Disability Programmes", t: "Allied" },
   // { n: "PDCP", d: "Professional Diploma in Clinical Psychology", t: "Allied" },
 ];
-export const FILTERS = ["All", "Medical", "Ayurveda", "Homoeopathy", "Nursing", "Pharmacy", "Paramedical", "Ph.D." /* , "Allied" */];
+export const FILTERS = ["All", "Medical", "Ayurveda", "Homoeopathy", "Nursing", "Pharmacy", "Paramedical", "Management & Sciences", "Certificate Courses", "Ph.D." /* , "Allied" */];
 
 // Doctoral programme — has its own dedicated admission cell.
 export const PHD_ADMISSION = {
@@ -189,6 +206,17 @@ export const DEPARTMENT_HIGHLIGHTS = [
       { t: "Extensive Clinical Training", d: "Hands-on learning through a 1400+ bed multispecialty teaching hospital." },
       { t: "Technology-Integrated & Patient-Centered Learning", d: "A future-ready curriculum designed to develop competent, skilled, and confident healthcare professionals." },
       { t: "Ethical & Compassionate Healthcare Professionals", d: "Focused on developing skilled healthcare professionals committed to lifelong learning and community well-being." },
+    ],
+  },
+  {
+    id: "Management & Sciences",
+    name: "Amaltas Institute of Management, Commerce & Sciences",
+    highlights: [
+      { t: "Management & Commerce", d: "BBA, MBA, B.Com and M.Com programmes." },
+      { t: "Library Science, Design & Hospitality", d: "B.Lib, M.Lib, B.Design and Hotel Management." },
+      { t: "Social Work", d: "Bachelor (BSW) and Master (MSW) of Social Work." },
+      { t: "Agriculture", d: "B.Sc and M.Sc Agriculture." },
+      { t: "Sciences", d: "B.Sc in Chemistry, Botany, Zoology, Physics, Maths, Biotechnology and Computer Science; M.Sc in Chemistry, Botany, Zoology, Physics, Maths and Computer Science." },
     ],
   },
   // Hidden — Allied & Rehabilitation Sciences department temporarily unlisted.

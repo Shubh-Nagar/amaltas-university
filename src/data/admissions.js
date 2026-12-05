@@ -153,6 +153,36 @@ export const ELIGIBILITY_CATEGORIES = [
       // { course: "Certificate – USG Technician",  eligibility: "12th with PCB" },
     ],
   },
+  {
+    id: "management-sciences",
+    label: "Management, Commerce & Sciences",
+    color: "#1a5f8a",
+    courses: [
+      { course: "BBA",                   eligibility: "12th passed — all streams" },
+      { course: "MBA",                   eligibility: "Graduation — all streams" },
+      { course: "B.Com",                 eligibility: "12th passed — all streams" },
+      { course: "M.Com",                 eligibility: "Graduation — all streams" },
+      { course: "B.Lib",                 eligibility: "Graduation — all streams" },
+      { course: "M.Lib",                 eligibility: "Graduation — all streams" },
+      { course: "B.Design",              eligibility: "12th passed — all streams" },
+      { course: "Hotel Management",      eligibility: "12th passed — all streams" },
+      { course: "BSW",                   eligibility: "12th passed — all streams" },
+      { course: "MSW",                   eligibility: "Graduation — all streams" },
+      { course: "B.Sc Agriculture",      eligibility: "12th passed — all streams" },
+      { course: "M.Sc Agriculture",      eligibility: "Graduation — all streams" },
+      { course: "B.Sc (Chemistry, Botany, Zoology, Physics, Maths, Biotechnology, Computer Science)", eligibility: "12th passed — all streams" },
+      { course: "M.Sc (Chemistry, Botany, Zoology, Physics, Maths, Computer Science)", eligibility: "Graduation — all streams" },
+    ],
+  },
+  {
+    id: "certificate",
+    label: "Certificate Courses",
+    color: "#8a5a1a",
+    courses: [
+      { course: "Certificate Course in AI in Healthcare",            eligibility: "All streams" },
+      { course: "Certificate Course in Hospital Information System", eligibility: "All streams" },
+    ],
+  },
   // Hidden — Allied & Rehabilitation eligibility category temporarily unlisted.
   // {
   //   id: "allied-rehab",
