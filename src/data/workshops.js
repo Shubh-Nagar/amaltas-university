@@ -6,6 +6,27 @@
 // differ, so they are NOT interchangeable. Recalibrate if a template is
 // replaced with a different layout.
 export const WORKSHOPS = {
+  ACCLMPCON_CRM: {
+    label: "ACCLMPCON 13th Pre-Conference CME – The Cardio-Renal-Metabolic (CRM) Continuum",
+    // Trimmed copy of the ticket-buyer list: name + email only (no phones).
+    excelPath: "/assets/ACCLMPCON%20CRM%20CME.xlsx",
+    templatePath: "/assets/certificate/ACCLMPCON%20CRM%20CME.pdf",
+    nameKey: "Full Name",
+    emailKey: "Email",
+    // Serif bold in the template's dark navy, like its body text.
+    font: "TimesRomanBold",
+    textColor: [0.11, 0.15, 0.33],
+    // 1200×847.5 pt page built from a 1600×1130 px image (1 px = 0.75 pt);
+    // the name sits between "This is to certify that" and the diamond rule
+    // (rule spans x ≈ 205–995 pt at y ≈ 418 pt).
+    nameBox: {
+      textCenterX: 600,
+      baselineY: 432,
+      maxWidth: 720,
+      maxFontSize: 30,
+      minFontSize: 14,
+    },
+  },
   ICAAICON_TC: {
     label: "ICAAICON 2026 – Tobacco Cessation Workshop",
     excelPath: "/assets/ICAAICON%20Tobacco%20Cessation.xlsx",

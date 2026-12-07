@@ -39,7 +39,10 @@ export async function generateCertificate(workshop, fullName) {
 
   const pdfDoc = await PDFDocument.load(templateBytes);
   const page = pdfDoc.getPage(0);
-  const font = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
+  // A workshop can pick a standard font (e.g. "TimesRomanBold") and an RGB
+  // colour (0–1) to match its template's lettering; default is Helvetica Bold.
+  const font = await pdfDoc.embedFont(StandardFonts[workshop.font] || StandardFonts.HelveticaBold);
+  const [r, g, b] = workshop.textColor || [0.08, 0.08, 0.08];
 
   // A template may have more than one blank for the name (e.g. a pledge line).
   const boxes = workshop.nameBoxes || [workshop.nameBox];
@@ -56,7 +59,7 @@ export async function generateCertificate(workshop, fullName) {
       y: baselineY,
       size: fontSize,
       font,
-      color: rgb(0.08, 0.08, 0.08),
+      color: rgb(r, g, b),
     });
   }
 
