@@ -62,6 +62,7 @@ const JobOpenings = lazy(() => import("./pages/JobOpenings.jsx"));
 // code only when they navigate to it, which keeps the first-load bundle small.
 // CertificateDownload in particular pulls in xlsx + pdf-lib.
 const CertificateDownload = lazy(() => import("./pages/CertificateDownload.jsx"));
+const ProfilePuneetMaheshwari = lazy(() => import("./pages/ProfilePuneetMaheshwari.jsx"));
 
 /* Real WhatsApp glyph (lucide-react ships no brand icons) */
 function WhatsAppIcon({ size = 24 }) {
@@ -164,6 +165,8 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/job-openings" element={<JobOpenings />} />
           <Route path="/certificates" element={<CertificateDownload />} />
+          {/* Unlisted profile — direct link only (no nav/footer/sitemap, noindex). */}
+          <Route path="/profile/dr-puneet-maheshwari" element={<ProfilePuneetMaheshwari />} />
           {/* Internal scratch route. It has no real content, so keep it out of
               the index — it was otherwise crawlable as a thin page. */}
           <Route
