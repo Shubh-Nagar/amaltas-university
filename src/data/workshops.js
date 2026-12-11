@@ -6,6 +6,27 @@
 // differ, so they are NOT interchangeable. Recalibrate if a template is
 // replaced with a different layout.
 export const WORKSHOPS = {
+  ICD11: {
+    label: "ICD-11 Workshop (9th – 10th December 2026)",
+    // Transcribed from the signed attendance sheet: name + email only, with
+    // titles stripped (the template already prints "Dr./Mr./Ms.").
+    excelPath: "/assets/ICD-11%20Workshop.xlsx",
+    templatePath: "/assets/certificate/ICD-11%20Workshop.pdf",
+    nameKey: "Full Name",
+    emailKey: "Email",
+    // Alegreya Bold Italic (the template's serif) in near-black.
+    fontPath: "/assets/certificate/fonts/Alegreya-BoldItalic.ttf",
+    textColor: [0.1, 0.1, 0.1],
+    // 1500×1060.5 pt page from a 2000×1414 px image (1 px = 0.75 pt); the
+    // line after "Dr./Mr./Ms." spans x ≈ 383–1375 pt at y ≈ 553 pt.
+    nameBox: {
+      textCenterX: 880,
+      baselineY: 568,
+      maxWidth: 920,
+      maxFontSize: 50,
+      minFontSize: 16,
+    },
+  },
   ACCLMPCON_CRM: {
     label: "ACCLMPCON 13th Pre-Conference CME – The Cardio-Renal-Metabolic (CRM) Continuum",
     // Trimmed copy of the ticket-buyer list: name + email only (no phones).

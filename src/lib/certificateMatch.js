@@ -1,8 +1,16 @@
 import * as XLSX from "xlsx";
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
+import fontkit from "@pdf-lib/fontkit";
 
+// Gmail ignores dots in the username (a.b@gmail.com == ab@gmail.com), so
+// strip them there — handwritten sheets often leave dots ambiguous.
 function normalizeEmail(v) {
-  return String(v || "").trim().toLowerCase();
+  const e = String(v || "").trim().toLowerCase().replace(/\s+/g, "");
+  const [user, domain] = e.split("@");
+  if (domain === "gmail.com" || domain === "googlemail.com") {
+    return `${user.replace(/\./g, "")}@gmail.com`;
+  }
+  return e;
 }
 
 // Looks up registrants in the workshop's Excel sheet by email. Several people
@@ -39,9 +47,20 @@ export async function generateCertificate(workshop, fullName) {
 
   const pdfDoc = await PDFDocument.load(templateBytes);
   const page = pdfDoc.getPage(0);
-  // A workshop can pick a standard font (e.g. "TimesRomanBold") and an RGB
+  // A workshop can pick a standard font (e.g. "TimesRomanBold") or a
+  // `fontPath`, and an RGB
   // colour (0–1) to match its template's lettering; default is Helvetica Bold.
-  const font = await pdfDoc.embedFont(StandardFonts[workshop.font] || StandardFonts.HelveticaBold);
+  // `fontPath` embeds a custom TTF (to match the template's own typeface).
+  let font;
+  if (workshop.fontPath) {
+    pdfDoc.registerFontkit(fontkit);
+    const fontRes = await fetch(workshop.fontPath);
+    if (!fontRes.ok) throw new Error("Could not load the certificate font");
+    // Variable fonts don't survive subsetting reliably, so embed whole.
+    font = await pdfDoc.embedFont(await fontRes.arrayBuffer(), { subset: false });
+  } else {
+    font = await pdfDoc.embedFont(StandardFonts[workshop.font] || StandardFonts.HelveticaBold);
+  }
   const [r, g, b] = workshop.textColor || [0.08, 0.08, 0.08];
 
   // A template may have more than one blank for the name (e.g. a pledge line).
