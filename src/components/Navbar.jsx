@@ -2,9 +2,16 @@ import React, { useState, useEffect, useRef } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import {
   ArrowRight, Menu, X, ChevronDown, ChevronRight,
-  Phone, Mail, Facebook, Instagram, Twitter, Youtube,
+  Phone, Mail, Facebook, Instagram, Twitter, Youtube, CalendarClock, Users,
 } from "lucide-react";
 import { NAV } from "../data/content.js";
+import { getVisitorCount } from "../lib/visitorCounter.js";
+
+// Stamped by Vite at build time (see vite.config.js), so it moves forward
+// automatically every time the site is rebuilt and deployed.
+const LAST_UPDATED = new Date(__BUILD_DATE__).toLocaleDateString("en-IN", {
+  day: "numeric", month: "short", year: "numeric",
+});
 
 function ChildLink({ to, label }) {
   if (to === "#" || to.startsWith("#")) {
@@ -102,6 +109,15 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [expandedMobile, setExpandedMobile] = useState(null);
   const loc = useLocation();
+  const isHome = loc.pathname === "/";
+  const [visitors, setVisitors] = useState(null);
+
+  // Count the visit on whichever page the session starts; shown on home only.
+  useEffect(() => {
+    let alive = true;
+    getVisitorCount().then((n) => { if (alive) setVisitors(n); });
+    return () => { alive = false; };
+  }, []);
   const onHome = loc.pathname === "/";
 
   useEffect(() => {
@@ -165,6 +181,16 @@ export default function Navbar() {
             <a href="mailto:registrar@amaltasuniversity.in">
               <Mail size={12} /> registrar@amaltasuniversity.in
             </a>
+            {isHome && (
+              <span className="topbar-stat">
+                <CalendarClock size={12} /> Last updated: {LAST_UPDATED}
+              </span>
+            )}
+            {isHome && visitors !== null && (
+              <span className="topbar-stat">
+                <Users size={12} /> Visitors: {visitors.toLocaleString("en-IN")}
+              </span>
+            )}
           </div>
           <div className="nav-topbar-right">
             <Link to="/phd-entrance-2027" className="topbar-pill new">Ph.D. Entrance 2027</Link>
