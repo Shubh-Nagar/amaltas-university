@@ -12,6 +12,7 @@ import { breadcrumbSchema } from "../../data/schema.js";
 const NP = "/assets/images%20of%20university/news-press";
 const GALLERY = [
   // Most recently uploaded — shown first
+  ...Array.from({ length: 16 }, (_, i) => `${NP}/dec-2026-news-${16 - i}.jpeg`),
   ...Array.from({ length: 11 }, (_, i) => `${NP}/ICAAICON%20clipping-${i + 1}.jpg`),
   ...Array.from({ length: 4 }, (_, i) => `${NP}/vijigishu-${i + 1}.jpg`),
   `${NP}/pharmacy%20day.jpg`, `${NP}/pharmacy%20day-1.jpg`,
