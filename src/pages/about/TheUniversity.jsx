@@ -320,22 +320,6 @@ export default function TheUniversity() {
             </div>
           </Reveal>
 
-          {/* University photo */}
-          <Reveal variant="img">
-            <div style={{ position: "relative", borderRadius: 26, overflow: "hidden", aspectRatio: "21/9", marginTop: 56, boxShadow: `0 40px 80px -40px rgba(16,128,59,.25)`, border: `3px solid ${G.greenBg}` }}>
-              <img
-                src="/assets/images%20of%20university/our%20purpose/university-png.webp"
-                alt="Amaltas University"
-                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
-                loading="lazy"
-                decoding="async"
-              />
-              <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, transparent 60%, rgba(16,128,59,.35) 100%)" }} />
-              <div style={{ position: "absolute", bottom: 16, left: 16, fontSize: 12.5, fontWeight: 600, display: "flex", alignItems: "center", gap: 7, background: "rgba(255,255,255,.88)", backdropFilter: "blur(8px)", color: G.green, padding: "7px 14px", borderRadius: 100, border: `1px solid ${G.border}` }}>
-                <Leaf size={12} /> Where Healing Grows
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
 

@@ -9,6 +9,7 @@ import {
 import HelixCanvas from "../components/HelixCanvas.jsx";
 import NPFWidget from "../components/NPFWidget.jsx";
 import BrochureModal from "../components/BrochureDownload.jsx";
+import HomePosterPopup from "../components/HomePosterPopup.jsx";
 import Blob from "../components/Blob.jsx";
 // MagicBento pulls in GSAP (~70 KB) and sits well below the fold — load it on demand.
 const MagicBento = lazy(() => import("../components/MagicBento.jsx"));
@@ -31,8 +32,13 @@ const IMGS = {
   instBanner:   "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1800&q=80",
 };
 
+/* Slides listed in HERO_CONTAIN are shown whole (letterboxed) instead of cropped
+   to the frame — for posters whose edges carry text. */
+const HERO_COURSES_POSTER = "/assets/popup/courses-offered-2026.webp";
+const HERO_CONTAIN = new Set([HERO_COURSES_POSTER]);
 const HERO_GALLERY = [
   "/assets/images%20of%20university/hero%20section/Screenshot_20260619-130301_Instagram.jpg.webp",
+  HERO_COURSES_POSTER,
   "/assets/images%20of%20university/hero%20section/Screenshot_20260619-130315_Instagram.jpg.webp",
   "/assets/images%20of%20university/hero%20section/Screenshot_20260619-130325_Instagram.jpg.webp",
   "/assets/images%20of%20university/hero%20section/Screenshot_20260619-130337_Instagram.jpg.webp",
@@ -175,7 +181,7 @@ function LifeGrid() {
         <Reveal>
           <div style={{ textAlign: "center" }}>
             <span className="eyebrow" style={{ justifyContent: "center" }}>Life at Amaltas</span>
-            <h2 style={{ maxWidth: 760, margin: "12px auto 0", fontSize: "clamp(2rem,4.5vw,3.2rem)" }}>More than a campus — a community that grows together.</h2>
+            <h2 style={{ maxWidth: 760, margin: "12px auto 0", fontSize: "clamp(2rem,4.5vw,3.2rem)" }}>More than a campus, a community that grows together.</h2>
             <p className="lead" style={{ margin: "16px auto 0", textAlign: "center" }}>
               From the yoga ground that set a world record to festivals, sport, and service — student life here is vivid, safe, and full of belonging.
             </p>
@@ -680,8 +686,8 @@ function HeroPhotoScroller() {
         <img
           key={src}
           src={src}
-          alt="Life at Amaltas University"
-          className={`hero-photo-slide ${i === active ? "on" : ""}`}
+          alt={src === HERO_COURSES_POSTER ? "Amaltas University — courses offered, admissions open" : "Life at Amaltas University"}
+          className={`hero-photo-slide ${i === active ? "on" : ""} ${HERO_CONTAIN.has(src) ? "contain" : ""}`}
           width={1080}
           height={1336}
           loading={i === 0 ? "eager" : "lazy"}
@@ -795,6 +801,7 @@ export default function Home() {
         keywords="Amaltas University, Amaltas University Dewas, MBBS admission Dewas, BAMS college Madhya Pradesh, BHMS college Dewas, B.Sc Nursing admission Madhya Pradesh, B.Pharm college Dewas, best medical university Madhya Pradesh"
         jsonLd={[ORGANIZATION_SCHEMA, WEBSITE_SCHEMA, FAQ_SCHEMA]}
       />
+      <HomePosterPopup />
       {/* ════════════════════════════════════════
           HERO
       ════════════════════════════════════════ */}

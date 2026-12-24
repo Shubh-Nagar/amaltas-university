@@ -116,12 +116,22 @@ export default function AmaltasAssistant({ className }) {
 
   // Pop the chat open every time the home page is visited.
   useEffect(() => {
+    // If the homepage announcement poster is showing, wait until it is closed.
     if (pathname !== "/") return;
-    autoOpenTimer.current = setTimeout(() => {
-      autoOpened.current = true;
-      setOpen(true);
-    }, AUTO_OPEN_DELAY);
-    return () => clearTimeout(autoOpenTimer.current);
+    const schedule = () => {
+      clearTimeout(autoOpenTimer.current);
+      autoOpenTimer.current = setTimeout(() => {
+        if (window.__homePosterOpen) return; // poster still up; the close event reschedules
+        autoOpened.current = true;
+        setOpen(true);
+      }, AUTO_OPEN_DELAY);
+    };
+    schedule();
+    window.addEventListener("home-poster-closed", schedule);
+    return () => {
+      clearTimeout(autoOpenTimer.current);
+      window.removeEventListener("home-poster-closed", schedule);
+    };
   }, [pathname]);
 
   const close = useCallback((refocus) => {
